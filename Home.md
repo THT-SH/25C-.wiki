@@ -25,4 +25,4 @@ Welcome to the 25C- wiki!
     - [코드](https://github.com/THT-SH/25C-/wiki/%5B250407-_6%EC%A3%BC%EC%B0%A8-%EC%BD%94%EB%93%9C%5D)
 - [7주차 강의내용]()
     - [과제]()
-    - [코드]()
+    - [코드](https://github.com/THT-SH/25C-/wiki/%5B250414-_7%EC%A3%BC%EC%B0%A8-%EC%BD%94%EB%93%9C%5D)
