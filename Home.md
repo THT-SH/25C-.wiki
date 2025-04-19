@@ -24,5 +24,5 @@ Welcome to the 25C- wiki!
     - [과제](https://github.com/THT-SH/25C-/wiki/%5B250407-_06%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C%5D-Interpreter-%EC%99%80-Compiler)
     - [코드](https://github.com/THT-SH/25C-/wiki/%5B250407-_6%EC%A3%BC%EC%B0%A8-%EC%BD%94%EB%93%9C%5D)
 - 7주차 [강의내용]()
-    - [과제]()
+    - [과제](https://github.com/THT-SH/25C-/wiki/%ED%8F%AC%EC%9D%B8%ED%84%B0-%EA%B3%BC%EC%A0%9C)수정중
     - [코드](https://github.com/THT-SH/25C-/wiki/%5B250414-_7%EC%A3%BC%EC%B0%A8-%EC%BD%94%EB%93%9C%5D)
