@@ -13,9 +13,8 @@ Welcome to the 25C- wiki!
 202210113 김성훈
 
 202210019 백세희
-- [2주차 강의내용]()
-    - [코드]()
-- [3주차 강의내용]()
+- [2주차 강의내용 및 코드](https://github.com/carrotbyroot77/COP_Team-5_ex250310_second/wiki)수정중
+- [3주차 강의내용](https://github.com/THT-SH/25C-/wiki/%5B250317-_03%EC%A3%BC%EC%B0%A8-%EA%B0%95%EC%9D%98-%EC%A0%95%EB%A6%AC%5D)
     - [과제]()
     - [코드]()
 - [4주차 강의내용]()
