@@ -12,4 +12,4 @@ Welcome to the 25C- wiki!
 
 202210113 김성훈
 
-202210019 백세희 [링크](https://github.com/carrotbyroot77/COP_Team-5_ex250310_second/wiki/%5B250414-_7%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C%5D)
+202210019 백세희 [링크](https://github.com/THT-SH/25C-/wiki/202210019-%EB%B0%B1%EC%84%B8%ED%9D%AC-2%E2%80%907%EC%A3%BC%EC%B0%A8-C%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
