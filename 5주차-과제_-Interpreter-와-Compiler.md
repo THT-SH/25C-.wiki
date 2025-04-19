@@ -1,6 +1,6 @@
 ### 원본 링크
 user: carrotbyroot77
-[[250407 _06주차 과제] Interpreter 와 Compiler](https://github.com/carrotbyroot77/COP_Team-5_ex250310_second/wiki/%5B250407-_06%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C%5D-Interpreter-%EC%99%80-Compiler)
+[[250407 _05주차 과제] Interpreter 와 Compiler](https://github.com/carrotbyroot77/COP_Team-5_ex250310_second/wiki/%5B250407-_05%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C%5D-Interpreter-%EC%99%80-Compiler)
 
 참고!(https://jins-dev.tistory.com/entry/Compiler-%EC%99%80-Interpreter-%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%EC%B0%A8%EC%9D%B4%EC%A0%90)
 
