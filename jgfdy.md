@@ -11,11 +11,11 @@ int main()
 	fclose(fp);
 
 	FILE* fpRead = NULL;
-	fpRead = fopen("mydat.txt", "rt");
+	fpRead = fopen("mydata.txt", "rt");
 	int n;
 	double d;
 	char buf[1024];
-	fscnaf(fpRead, "%d %lf %s", &n, &d, buf);
+	fscanf(fpRead, "%d %lf %s", &n, &d, buf);
 	fclose(fpRead);
 
 	printf("data : %d %g %s\n", n, d, buf);
